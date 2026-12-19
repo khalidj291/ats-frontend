@@ -26,7 +26,7 @@ export default function ContactCTA() {
 
             <p className="text-gray-600 text-sm leading-relaxed max-w-md">
               Whether you need a new installation, system upgrade, or AMC support,
-              our team is ready to assist across India.
+              our team is ready to assist PAN India.
             </p>
 
             <div className="w-8 h-[2px] bg-orange-500 mt-5" />
@@ -53,7 +53,7 @@ export default function ContactCTA() {
             </div>
 
             <p className="text-gray-500 text-xs mt-1 md:text-right">
-              Serving India
+              Serving PAN India
             </p>
           </div>
 

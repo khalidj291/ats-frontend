@@ -13,13 +13,13 @@ export default function Hero() {
         <div className="max-w-6xl mx-auto px-6">
 
           <h1 className="text-5xl md:text-7xl font-bold leading-tight">
-            Gas Detection <br />
+            Repairing & Gas Detection <br />
             <span className="text-orange-500">Industrial Safety</span>
           </h1>
 
           <p className="mt-5 max-w-lg text-gray-300 text-lg">
             Installation, repair, and maintenance of gas detection systems,
-            flame detectors, and industrial safety equipment across all of India.
+            flame detectors, and industrial safety equipment PAN India.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">

@@ -12,7 +12,7 @@ const reasons = [
   {
     number: "03",
     title: "Regional Presence",
-    desc: "Fast on-site response across all of India.",
+    desc: "Fast on-site response PAN India.",
   },
   {
     number: "04",
